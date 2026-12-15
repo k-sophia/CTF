@@ -1,7 +1,7 @@
 # DoD Cyber Sentinel
 
 <p align="center">
-  <img src="./images/badge.png" alt="Placement and Points" width="350"/>
+  <img src="../badges_and_certs/DoD_Cyber_Sentinel_Badge.png" alt="Placement and Points" width="350"/>
 </p>
 
 This is a writeup for the challenges in the 2025 DoD Cyber Sentinel. 

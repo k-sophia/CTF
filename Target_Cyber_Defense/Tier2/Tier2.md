@@ -3,7 +3,7 @@
 **Theme:** Rewind the clock and conduct the attack.
 
 <p align="center">
-  <img src="../images/Tier2_Badge.png" alt="Tier 2 Badge" width="350"/>
+  <img src="../../badges_and_certs/Target_Cyber_Defense_Tier2_Badge.png" alt="Tier 2 Badge" width="350"/>
 </p>
 
 ## 🔍 Challenges
@@ -35,5 +35,5 @@
 Achieved **34th place** overall in Tier 2 with **11,830 points**.
 
 <p align="center">
-  <img src="./images/placement_and_points.png" alt="Placement and Points" width="550"/>
+  <img src="../images/Tier2_placement_and_points.png" alt="Placement and Points" width="550"/>
 </p>

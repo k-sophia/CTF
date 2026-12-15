@@ -11,4 +11,4 @@ Reverse google search the second image to see it is a building of **Harrods**. N
 
 CTF Flag: **C1{Peter’s_Lowndes}**
 
-![Reverse Google Search](../images/Cafe_confidential3.png)
+![Reverse Google Search](../images/Cafe_Confidential3.png)

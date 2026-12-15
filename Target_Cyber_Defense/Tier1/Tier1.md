@@ -3,7 +3,7 @@
 **Theme:** A ransom demand has been received. Play the defender to identify the intrusion and determine how data was exfiltrated. 
 
 <p align="center">
-  <img src="../images/Tier1_Badge.png" alt="Tier 1 Badge" width="350"/>
+  <img src="../../badges_and_certs/Target_Cyber_Defense_Tier1_Badge.png" alt="Tier 1 Badge" width="350"/>
 </p>
 
 ## 🔍 Challenges
@@ -32,5 +32,5 @@
 Achieved **40th place** overall in Tier 1 with **3,430 points**.
 
 <p align="center">
-  <img src="./images/placement_and_points.png" alt="Placement and Points" width="550"/>
+  <img src="../images/Tier1_placement_and_points.png" alt="Placement and Points" width="550"/>
 </p>
