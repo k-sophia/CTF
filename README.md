@@ -2,7 +2,9 @@
 
 This repository contains writeups for multiple CTF competitions. Each folder corresponds to a different event or challenge series.
 
-## 📂 CTF Events
+> For a full log of CTF competitions and cybersecurity events participated in (including events without writeups, badges/certificates) see **[EVENTS.md](./EVENTS.md)**.
+
+## 📂 CTF Events Writeups
 
 ### [Target Cyber Defense](./Target_Cyber_Defense)
 - **Status:** Writeups In Progress
